@@ -195,13 +195,12 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 ```
 ## Output screen shots of proteus  :
- ![Screenshot (980)](https://github.com/user-attachments/assets/3389ee4b-9fd4-47fd-b1e3-5729b60bb5f2)
+<img width="951" height="732" alt="723502562-80fa8f66-1c53-4752-bba9-7d636917c0e9" src="https://github.com/user-attachments/assets/5a01f818-29e8-4795-b409-0de0032ff763" />
 
- ![Screenshot (981)](https://github.com/user-attachments/assets/c35b5705-fd50-4ab3-a449-98d9cc98a575)
 
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
  
-![Screenshot 2025-04-17 154149](https://github.com/user-attachments/assets/38a57413-f76d-447a-a78f-b5c080a55557)
+<img width="873" height="744" alt="723502474-ff7feb85-5c66-4897-af41-355fd76df735" src="https://github.com/user-attachments/assets/ecfd9ddb-7218-4518-90e8-22b769a778b4" />
  
 ## Result :
 Interfacing a push button and interrupt genrateion is simulated using proteus 
